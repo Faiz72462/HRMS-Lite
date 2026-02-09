@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/api/',
+    baseURL: import.meta.env.VITE_API_URL || 'https://hrms-lite-production-16c4.up.railway.app/api/',
     headers: {
         'Content-Type': 'application/json',
     },
@@ -27,7 +27,7 @@ api.interceptors.response.use(
             try {
                 const refreshToken = localStorage.getItem('refresh_token');
                 if (refreshToken) {
-                    const response = await axios.post('http://127.0.0.1:8000/api/token/refresh/', {
+                    const response = await axios.post('https://hrms-lite-production-16c4.up.railway.app/api/token/refresh/', {
                         refresh: refreshToken
                     });
                     const { access } = response.data;

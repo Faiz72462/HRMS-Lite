@@ -138,3 +138,8 @@ USE_TZ = True
 STATIC_URL = 'static/'
 
 CORS_ALLOW_ALL_ORIGINS = True
+
+CSRF_TRUSTED_ORIGINS = [
+    "https://hrms-lite-production-16c4.up.railway.app",
+    "https://*.railway.app",
+]

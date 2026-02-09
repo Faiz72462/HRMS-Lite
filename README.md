@@ -78,7 +78,7 @@ This application serves as a centralized platform for:
     npm install
     ```
 3.  Configure API Endpoint:
-    *   By default, it connects to `http://127.0.0.1:8000/api/`.
+    *   By default, it connects to `https://hrms-lite-production-16c4.up.railway.app/api/`.
     *   To change this (e.g., for testing a production backend locally), create a `.env` file in `frontend/`:
         ```env
         VITE_API_URL=https://your-production-backend.onrender.com/api/
@@ -87,7 +87,7 @@ This application serves as a centralized platform for:
     ```bash
     npm run dev
     ```
-    *Frontend runs at `http://localhost:5173`*
+    *Frontend runs at `http://localhost:5174`*
 
 ## 🔗 API Endpoints
 
@@ -132,4 +132,4 @@ This project is configured for cloud deployment:
 
 ---
 
-*Developed by [Your Name]*
+*Developed by MOHD FAIZ KHAN*

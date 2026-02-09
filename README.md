@@ -31,6 +31,18 @@ This application serves as a centralized platform for:
     *   Production: PostgreSQL (via `dj-database-url`)
 *   **Deployment**: Ready for Render (Backend) & Vercel (Frontend)
 
+## 🔐 Authentication Note & Demo Credentials
+
+The assignment assumes a **single admin user with no authentication required**.
+
+However, **basic JWT authentication** was added to simulate a realistic admin-only internal system.  
+All core assignment functionality remains unchanged.
+
+### Demo Admin Login
+```bash
+Username: admin
+Password: admin@123
+```
 ## 🚀 How to Run Locally
 
 ### Prerequisites
